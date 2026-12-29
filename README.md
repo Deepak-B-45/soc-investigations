@@ -41,7 +41,14 @@ Each investigation report follows this structure:
 - Recommended action
 
 ## Evidence
-Screenshots of the Wazuh dashboard, authentication events, and security alerts are included in the repository.
+
+Screenshots of the Wazuh dashboard, authentication events, and security alerts captured during the lab:
+
+1. [Wazuh Dashboard](01-Wazuh-Dashboard.png.png)
+2. [Windows Failed Login – Event ID 4625](02-Failed-Login-4625.png.png)
+3. [Ubuntu SSH Failed Login Logs](03-SSH-Failed-Login-Logs.webp.png)
+4. [Wazuh Security Events Overview](04-Wazuh-Security-Events-Overview.webp.png)
+5. [Wazuh Failed Login Detection – Rule ID 60122](05-Failed-Login-Detection-60122.webp.png)
 
 ## Learning Outcomes
 - Security event monitoring
