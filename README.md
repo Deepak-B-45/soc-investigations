@@ -1,51 +1,55 @@
 # SOC Investigation Practice – Wazuh SIEM Home Lab
 
 ## Project Overview
-This repository documents my hands-on SOC Analyst practice using a Wazuh SIEM home lab. I performed and documented eight security investigation scenarios involving Windows, Linux, network, web, and email-based threats.
+This project demonstrates hands-on SOC investigation practice using Wazuh SIEM in a home lab environment. It focuses on reviewing security alerts, analysing suspicious activity, identifying indicators of compromise (IOCs), and documenting investigation findings.
 
-## Tools and Technologies
-- Wazuh SIEM 4.7
-- Kali Linux
-- Windows
-- Linux (Ubuntu)
+## Lab Environment
+- Wazuh SIEM installed on Ubuntu VM
+- Windows 11 endpoint
+- Linux endpoint
+- VMware virtualisation environment
+
+## Tools Used
+- Wazuh SIEM
+- Ubuntu Linux
+- Windows 11
+- Linux
 - Wireshark
 - Nmap
 - hping3
 - Sysmon
 
-## Security Investigation Scenarios
+## SOC Investigation Scenarios
+The following eight scenarios were investigated and documented:
 
-1. RDP Brute-Force Investigation
-2. SSH Brute-Force Investigation (Linux)
-3. SYN Flood (DoS) Investigation
+1. RDP Brute-Force Activity
+2. SSH Brute-Force Activity
+3. SYN Flood (DoS) Activity
 4. Suspicious PowerShell Activity
-5. Malicious File Drop Investigation
-6. Network Port Scan Investigation
+5. Suspicious File Drop
+6. Network Port Scanning
 7. Web Server Attack Log Analysis
 8. Phishing Email Header Analysis
 
 ## Investigation Methodology
-
-Each investigation follows a structured process:
+Each investigation report follows this structure:
 
 - Alert identification
-- Log and event analysis
-- Investigation and evidence collection
+- Investigation and analysis
 - Indicators of Compromise (IOCs)
 - Investigation verdict
-- Recommended security actions
+- Recommended action
+
+## Evidence
+Screenshots of the Wazuh dashboard, authentication events, and security alerts are included in the repository.
 
 ## Learning Outcomes
-
-- SIEM monitoring and security alert analysis
-- Windows and Linux log investigation
-- Network traffic analysis
-- Basic incident triage
+- Security event monitoring
+- Alert investigation and analysis
+- Windows and Linux authentication log analysis
 - Understanding common attack techniques
-- Security investigation documentation
+- IOC identification
+- SOC investigation documentation
 
-## Repository Purpose
-
-This project demonstrates my practical cybersecurity learning and SOC investigation skills as an entry-level SOC Analyst candidate.
-
-**GitHub:** [Deepak-B-45](https://github.com/Deepak-B-45)
+## Disclaimer
+All activities were performed for educational purposes in a controlled lab environment.
